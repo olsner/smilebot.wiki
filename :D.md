@@ -1,6 +1,6 @@
 # Welcome to the smilebot/`##:D` wiki!
 
-`##:D` is the best channel on Freenode, and like all the best things in life `##:D` is completely free.
+`##:D` is the best channel on libera.chat, and like all the best things in life `##:D` is completely free.
 
     :D  CONFORM  :D
 
